@@ -1,0 +1,5 @@
+# shfmt -w scripts/*.sh hw/*/*.sh reads these settings
+[*.sh]
+indent_style = space
+indent_size = 2
+switch_case_indent = true

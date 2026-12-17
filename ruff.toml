@@ -1,0 +1,6 @@
+# ruff format scripts error_control; ruff check scripts error_control
+line-length = 110
+target-version = "py37"
+
+[lint]
+select = ["F", "E9"]

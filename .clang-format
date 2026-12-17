@@ -1,0 +1,13 @@
+# clang-format 14 or later: clang-format -i *.c *.h hw/*.c hw/*.h tests/*.c
+# (verify.inc: clang-format -i --assume-filename=verify.c verify.inc)
+Language: Cpp
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 110
+BreakBeforeBraces: Linux
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Never
+SortIncludes: Never
+ReflowComments: false

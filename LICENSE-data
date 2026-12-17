@@ -1,0 +1,23 @@
+Data license
+
+Copyright (c) 2026, Universitat Politècnica de València
+
+The data in this repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). The data are the run
+outputs and their summaries, the figure data and the tables:
+
+  runs/
+  data/figures/
+  data/verification/
+
+You may share and adapt them for any purpose, provided you give appropriate
+credit, by citing the paper below, and indicate whether you made changes.
+
+  M. Ramos and J. Flich, "Fewer Bits, Conserved Mass: CCS, Exactly
+  Conservative Sub-16-Bit Storage for the Lattice Boltzmann Method".
+
+Summary of the license: https://creativecommons.org/licenses/by/4.0/
+Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+The code, the RTL and the scripts are under the BSD 3-Clause License, in the
+file LICENSE.

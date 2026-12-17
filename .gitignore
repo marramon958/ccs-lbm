@@ -1,0 +1,6 @@
+lbm_mx
+tests/test_mxq
+runs/
+hw/tb/obj_*
+hw/tb/*.build.log
+hw/tb/base.build.log

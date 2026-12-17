@@ -1,0 +1,1 @@
+MET ncu=4 mhz=240 mx=0 pack=1 mem=ddr WNS=0.027 WHS=0.008

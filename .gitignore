@@ -4,3 +4,8 @@ runs/
 hw/tb/obj_*
 hw/tb/*.build.log
 hw/tb/base.build.log
+gpu/*.o
+gpu/g2b
+gpu/test_codec
+gpu/test_cellblock
+gpu/test_warp

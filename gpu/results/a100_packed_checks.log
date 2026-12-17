@@ -1,0 +1,217 @@
+(A100 node)
+Fri Dec  4 17:55:10 CET 2026
+NVIDIA A100-PCIE-40GB
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 13 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 13 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 13 bits: 4848 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 14 bits: 4848 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 13 bits: 7520 values stored as escapes in 30 steps, escape errors 0
+check taylor_green FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check taylor_green FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 64912 of 147456 initial values (4.40e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check taylor_green FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 64912 of 147456 initial values (4.40e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 93904 of 147456 initial values (6.37e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 13 bits: 5193 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 14 bits: 5188 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 13 bits: 19745 values stored as escapes in 30 steps, escape errors 0
+check cyl1         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 411690 (host 0 0 0 411690); general path 0 of 411690 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cyl1         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 411690 (host 0 0 0 411690); general path 0 of 411690 fluid updates
+  packed 14 bits: 7274 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 44810 of 129600 initial values (3.46e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl1         FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 411690 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 44810 of 129600 initial values (3.46e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 66322 of 129600 initial values (5.12e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl2         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 733620 (host 0 0 0 733620); general path 0 of 733620 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cyl2         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 733620 (host 0 0 0 733620); general path 0 of 733620 fluid updates
+  packed 14 bits: 18665 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 78812 of 230400 initial values (3.42e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl2         FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 733620 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 78812 of 230400 initial values (3.42e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 117932 of 230400 initial values (5.12e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,980.7,17107.9,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,877.3,19123.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,878.9,19088.4,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1903.2,8815.2,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1914.4,8763.9,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1932.1,8683.3,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,2046.8,8196.8,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,2066.7,8118.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,2079.9,8066.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 67298192 of 150994944 initial values (4.46e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,894.9,18748.2,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,805.3,20832.3,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,805.0,20840.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1605.2,10451.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1577.7,10634.1,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1606.4,10444.2,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 67295248 of 150994944 initial values (4.46e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 96450320 of 150994944 initial values (6.39e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,960.8,16823.0,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,986.5,16384.6,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,948.3,17044.4,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1848.7,8742.9,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1855.1,8712.6,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,1833.3,8816.2,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,1961.0,8242.0,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,2000.6,8079.0,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,1981.4,8157.2,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,1971.6,8198.0,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,1974.5,8185.8,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,1969.5,8206.7,0.000e+00,0,0,0,1.725e-01
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,837.0,19309.4,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,856.2,18878.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,777.5,20788.1,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1528.7,10573.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1566.8,10315.6,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,1534.1,10535.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,1764.2,9161.7,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,1744.8,9263.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,1772.0,9121.3,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,1744.2,9266.6,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,1718.3,9406.2,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,1760.6,9180.1,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,982.5,16760.5,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,938.9,17538.5,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,920.9,17882.6,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,1958.6,8407.8,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,1935.6,8507.5,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,1956.6,8416.3,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,2115.6,7783.9,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,2075.1,7935.7,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,2068.1,7962.5,2.465e-04,0,0,0,2.465e-04
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 29174644 of 148206276 initial values (1.97e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,914.3,18010.3,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,816.0,20180.7,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,823.1,20006.0,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,1639.7,10042.9,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,1637.5,10056.4,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,1615.9,10191.0,2.465e-04,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 29166828 of 148206276 initial values (1.97e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 77002204 of 148206276 initial values (5.20e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,962.6,16733.9,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,878.5,18334.7,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,879.0,18325.3,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1828.4,8809.8,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1829.3,8805.5,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1832.0,8792.5,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2095.6,7686.6,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw14,escapes_per_value,1.971e-03,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2186.4,7367.2,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw14,escapes_per_value,4.582e-03,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2163.6,7444.8,0.000e+00,0,0,0,1.162e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw14,escapes_per_value,4.213e-03,escape_errors,0
+g2b_gpu_init: 51691482 of 144970560 initial values (3.57e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,856.1,18815.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,791.9,20339.8,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,795.6,20246.7,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1561.1,10318.2,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1588.6,10139.8,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1604.1,10041.4,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 51688922 of 144970560 initial values (3.57e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 76595278 of 144970560 initial values (5.28e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,986.4,17122.0,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,890.0,18976.7,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,891.9,18936.3,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1904.4,8868.6,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1902.3,8878.3,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,1917.4,8808.4,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2289.4,7377.4,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw14,escapes_per_value,3.748e-03,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2488.4,6787.3,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw14,escapes_per_value,7.402e-03,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,2277.5,7415.7,0.000e+00,0,0,0,1.786e-01
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw14,escapes_per_value,4.104e-03,escape_errors,0
+g2b_gpu_init: 53619556 of 152006400 initial values (3.53e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,909.8,18564.0,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,825.5,20459.5,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,832.2,20295.9,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1647.6,10251.1,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1612.4,10474.9,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,1654.4,10208.8,0.000e+00,0,0,0,0.000e+00
+NVIDIA A100-PCIE-40GB (sm_80),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 53616836 of 152006400 initial values (3.53e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 79725020 of 152006400 initial values (5.24e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Fri Dec  4 18:09:15 CET 2026

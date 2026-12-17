@@ -1,0 +1,59 @@
+programmed ddr_ref_n4_240x
+== couette_s1_from0_n300
+link up: hbm_ready=True
+link at 12.00 Mbaud
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/couette_s1_from0_n300: 16x60x1, 4 units, 300 steps, 335517 cycles (1.165 cycles/cell/step, 4.660 per unit), 206.0 MLUPS at 240 MHz; HBM read 76355 write 68561 beats (16.10 bytes per update); load 0.0 s, run 0.01 s, read 0.1 s; 0 words differ
+PASS
+== poiseuille_s1_from39000_n300
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/poiseuille_s1_from39000_n300: 16x60x1, 4 units, 300 steps, 471754 cycles (1.638 cycles/cell/step, 6.552 per unit), 146.5 MLUPS at 240 MHz; HBM read 110494 write 99701 beats (23.36 bytes per update); load 0.0 s, run 0.01 s, read 0.1 s; 0 words differ
+PASS
+== taylor_green_s1_from0_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/taylor_green_s1_from0_n100: 128x128x1, 4 units, 100 steps, 941181 cycles (0.574 cycles/cell/step, 2.298 per unit), 417.8 MLUPS at 240 MHz; HBM read 659941 write 618014 beats (24.96 bytes per update); load 0.3 s, run 0.01 s, read 0.4 s; 0 words differ
+PASS
+== cavity_s1_from0_n300
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/cavity_s1_from0_n300: 80x80x1, 4 units, 300 steps, 1087379 cycles (0.566 cycles/cell/step, 2.265 per unit), 423.8 MLUPS at 240 MHz; HBM read 492055 write 457956 beats (15.83 bytes per update); load 0.1 s, run 0.01 s, read 0.2 s; 0 words differ
+PASS
+== cavity_s1_from49000_n200
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/cavity_s1_from49000_n200: 80x80x1, 4 units, 200 steps, 817505 cycles (0.639 cycles/cell/step, 2.555 per unit), 375.8 MLUPS at 240 MHz; HBM read 398672 write 369248 beats (19.20 bytes per update); load 0.1 s, run 0.01 s, read 0.2 s; 0 words differ
+PASS
+== cyl1_s1_from25000_n150
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/cyl1_s1_from25000_n150: 240x60x1, 4 units, 150 steps, 870428 cycles (0.403 cycles/cell/step, 1.612 per unit), 595.6 MLUPS at 240 MHz; HBM read 717626 write 649220 beats (20.25 bytes per update); load 0.3 s, run 0.01 s, read 0.3 s; 0 words differ
+PASS
+== cyl2_s1_from25000_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/cyl2_s1_from25000_n100: 320x80x1, 4 units, 100 steps, 942239 cycles (0.368 cycles/cell/step, 1.472 per unit), 652.1 MLUPS at 240 MHz; HBM read 820191 write 763623 beats (19.80 bytes per update); load 0.4 s, run 0.01 s, read 0.5 s; 0 words differ
+PASS
+== tg1024_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed tile reference
+tile reference: sigma_dec 0 values differ
+tile reference: sigma_enc 0 values differ
+cases_ref/tg1024_n100: 1024x1024x1, 4 units, 100 steps, 30087116 cycles (0.287 cycles/cell/step, 1.148 per unit), 836.4 MLUPS at 240 MHz; HBM read 28938193 write 28465157 beats (17.52 bytes per update); load 18.3 s, run 0.14 s, read 19.3 s; 0 words differ
+PASS
+ALL DONE

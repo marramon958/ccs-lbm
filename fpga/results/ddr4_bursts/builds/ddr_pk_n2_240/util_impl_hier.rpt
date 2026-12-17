@@ -1,0 +1,134 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (lin64) Build 4029153 Fri Oct 13 20:13:54 MDT 2023
+| Date         : Sat Dec  5 17:20:01 2026
+| Host         : build host running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file runs/ddr_pk_n2_240/util_impl_hier.rpt
+| Design       : lbm_vcu128_top
+| Device       : xcvu37p-fsvh2892-2L-e
+| Speed File   : -2L
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------------------+------------------------------------------------------------------+------------+------------+---------+-------+--------+--------+--------+------+------------+
+|                 Instance                |                              Module                              | Total LUTs | Logic LUTs | LUTRAMs |  SRLs |   FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++-----------------------------------------+------------------------------------------------------------------+------------+------------+---------+-------+--------+--------+--------+------+------------+
+| lbm_vcu128_top                          |                                                            (top) |     283708 |     264790 |    2582 | 16336 | 244256 |     87 |    163 |    6 |        517 |
+|   (lbm_vcu128_top)                      |                                                            (top) |         16 |         16 |       0 |     0 |     55 |      0 |      0 |    0 |          0 |
+|   DDR0                                  |                                                           ddr4_0 |      14245 |      12857 |     816 |   572 |  17835 |     25 |      1 |    0 |          3 |
+|     inst                                |                                                      ddr4_0_ddr4 |      14245 |      12857 |     816 |   572 |  17835 |     25 |      1 |    0 |          3 |
+|       (inst)                            |                                                      ddr4_0_ddr4 |          0 |          0 |       0 |     0 |      1 |      0 |      0 |    0 |          0 |
+|       u_ddr4_infrastructure             |                                ddr4_0ddr4_v2_2_20_infrastructure |         41 |         41 |       0 |     0 |     65 |      0 |      0 |    0 |          0 |
+|       u_ddr4_mem_intfc                  |                                            ddr4_0_ddr4_mem_intfc |      12763 |      11896 |     816 |    51 |  16359 |     25 |      1 |    0 |          3 |
+|         (u_ddr4_mem_intfc)              |                                            ddr4_0_ddr4_mem_intfc |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_ddr_cal_riu                   |                                              ddr4_0_ddr4_cal_riu |       1334 |       1223 |      64 |    47 |   1045 |     24 |      0 |    0 |          3 |
+|         u_ddr_cal_top                   |                                       ddr4_0ddr4_v2_2_20_cal_top |       6137 |       6134 |       0 |     3 |   9642 |      1 |      1 |    0 |          0 |
+|         u_ddr_mc                        |                                            ddr4_0ddr4_v2_2_20_mc |       2503 |       2502 |       0 |     1 |   2479 |      0 |      0 |    0 |          0 |
+|         u_ddr_ui                        |                                            ddr4_0ddr4_v2_2_20_ui |       1700 |        948 |     752 |     0 |   2461 |      0 |      0 |    0 |          0 |
+|         u_en_vtc_sync                   |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized4 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_fab_rst_sync                  |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized4_0 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_io_addr_strobe_lvl_sync       |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized9 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_io_addr_sync                  |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized8 |        733 |        733 |       0 |     0 |     64 |      0 |      0 |    0 |          0 |
+|         u_io_read_data_sync             |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized5 |          0 |          0 |       0 |     0 |     64 |      0 |      0 |    0 |          0 |
+|         u_io_ready_lvl_sync             |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized6 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_io_write_data_sync            |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized8_1 |        105 |        105 |       0 |     0 |     64 |      0 |      0 |    0 |          0 |
+|         u_io_write_strobe_sync          |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized9_2 |          1 |          1 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_mig_ddr4_phy                  |                                                       ddr4_0_phy |        290 |        290 |       0 |     0 |    324 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_bisc_complete_sync    |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized4_3 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_fixdly_rdy_low        |                      ddr4_0ddr4_v2_2_20_cal_sync__parameterized7 |          0 |          0 |       0 |     0 |     40 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_fixdly_rdy_upp        |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized7_4 |          0 |          0 |       0 |     0 |     40 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_phy_rdy_low           |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized7_5 |          0 |          0 |       0 |     0 |     40 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_phy_rdy_upp           |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized7_6 |          0 |          0 |       0 |     0 |     40 |      0 |      0 |    0 |          0 |
+|         u_phy2clb_phy_ready_sync        |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized4_7 |          0 |          0 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         u_riu2clb_valid_sync            |                    ddr4_0ddr4_v2_2_20_cal_sync__parameterized7_8 |          0 |          0 |       0 |     0 |     40 |      0 |      0 |    0 |          0 |
+|       u_ddr_axi                         |                                           ddr4_0ddr4_v2_2_20_axi |       1443 |        922 |       0 |   521 |   1410 |      0 |      0 |    0 |          0 |
+|         (u_ddr_axi)                     |                                           ddr4_0ddr4_v2_2_20_axi |          1 |          1 |       0 |     0 |      2 |      0 |      0 |    0 |          0 |
+|         axi_ar_channel_0                |                                ddr4_0ddr4_v2_2_20_axi_ar_channel |        134 |        134 |       0 |     0 |     91 |      0 |      0 |    0 |          0 |
+|         axi_aw_channel_0                |                                ddr4_0ddr4_v2_2_20_axi_aw_channel |        136 |        136 |       0 |     0 |     89 |      0 |      0 |    0 |          0 |
+|         axi_b_channel_0                 |                                 ddr4_0ddr4_v2_2_20_axi_b_channel |         13 |          9 |       0 |     4 |      4 |      0 |      0 |    0 |          0 |
+|         axi_cmd_arbiter_0               |                               ddr4_0ddr4_v2_2_20_axi_cmd_arbiter |         31 |         31 |       0 |     0 |     31 |      0 |      0 |    0 |          0 |
+|         axi_r_channel_0                 |                                 ddr4_0ddr4_v2_2_20_axi_r_channel |        547 |         30 |       0 |   517 |     29 |      0 |      0 |    0 |          0 |
+|         axi_w_channel_0                 |                                 ddr4_0ddr4_v2_2_20_axi_w_channel |        582 |        582 |       0 |     0 |   1164 |      0 |      0 |    0 |          0 |
+|   IC0                                   |                                                             ic_0 |      12954 |      11521 |    1074 |   359 |  29323 |      0 |    160 |    0 |          0 |
+|     inst                                |                                 ic_0axi_interconnect_v1_7_22_top |      12954 |      11521 |    1074 |   359 |  29323 |      0 |    160 |    0 |          0 |
+|       axi_interconnect_inst             |                    ic_0axi_interconnect_v1_7_22_axi_interconnect |      12954 |      11521 |    1074 |   359 |  29323 |      0 |    160 |    0 |          0 |
+|         crossbar_samd                   |                        ic_0axi_interconnect_v1_7_22_axi_crossbar |       1735 |       1732 |       0 |     3 |   1390 |      0 |      0 |    0 |          0 |
+|         mi_converter_bank               |      ic_0axi_interconnect_v1_7_22_converter_bank__parameterized0 |        941 |        227 |     714 |     0 |   2959 |      0 |      0 |    0 |          0 |
+|         mi_register_slice_bank          | ic_0axi_interconnect_v1_7_22_register_slice_bank__parameterized0 |        574 |        574 |       0 |     0 |   2303 |      0 |      0 |    0 |          0 |
+|         si_converter_bank               |                      ic_0axi_interconnect_v1_7_22_converter_bank |       7103 |       6752 |       0 |   351 |   9671 |      0 |      0 |    0 |          0 |
+|         si_data_fifo_bank               |                      ic_0axi_interconnect_v1_7_22_data_fifo_bank |       1810 |       1445 |     360 |     5 |   8427 |      0 |    160 |    0 |          0 |
+|         si_register_slice_bank          |                 ic_0axi_interconnect_v1_7_22_register_slice_bank |        817 |        817 |       0 |     0 |   4573 |      0 |      0 |    0 |          0 |
+|   dbg_hub                               |                                                          dbg_hub |        430 |        410 |      20 |     0 |    741 |      0 |      0 |    0 |          0 |
+|     (dbg_hub)                           |                                                          dbg_hub |          0 |          0 |       0 |     0 |      0 |      0 |      0 |    0 |          0 |
+|     inst                                |                                       dbg_hub_xsdbm_v3_0_0_xsdbm |        430 |        410 |      20 |     0 |    741 |      0 |      0 |    0 |          0 |
+|       BSCANID.u_xsdbm_id                |                                    dbg_hub_xsdbm_v3_0_0_xsdbm_id |        430 |        410 |      20 |     0 |    741 |      0 |      0 |    0 |          0 |
+|         (BSCANID.u_xsdbm_id)            |                                    dbg_hub_xsdbm_v3_0_0_xsdbm_id |         33 |         33 |       0 |     0 |     34 |      0 |      0 |    0 |          0 |
+|         CORE_XSDB.UUT_MASTER            |                                   dbg_hub_xsdbm_v3_0_0_icon2xsdb |        260 |        240 |      20 |     0 |    554 |      0 |      0 |    0 |          0 |
+|         CORE_XSDB.U_ICON                |                                        dbg_hub_xsdbm_v3_0_0_icon |         16 |         16 |       0 |     0 |     28 |      0 |      0 |    0 |          0 |
+|         SWITCH_N_EXT_BSCAN.bscan_inst   |                                       dbg_hub_ltlib_v1_0_1_bscan |          0 |          0 |       0 |     0 |      0 |      0 |      0 |    0 |          0 |
+|         SWITCH_N_EXT_BSCAN.bscan_switch |                                dbg_hub_xsdbm_v3_0_0_bscan_switch |        121 |        121 |       0 |     0 |    125 |      0 |      0 |    0 |          0 |
+|   u_board                               |                                                        lbm_board |     256064 |     239987 |     672 | 15405 | 196302 |     62 |      2 |    6 |        514 |
+|     (u_board)                           |                                                        lbm_board |          0 |          0 |       0 |     0 |     16 |      0 |      0 |    0 |          0 |
+|     g_i2c[0].u_i2c                      |                                                         i2c_byte |        121 |        121 |       0 |     0 |     79 |      0 |      0 |    0 |          0 |
+|     g_i2c[1].u_i2c                      |                                                       i2c_byte_0 |        126 |        126 |       0 |     0 |     79 |      0 |      0 |    0 |          0 |
+|     u_host                              |                                                        uart_host |       1410 |       1230 |     180 |     0 |   1022 |      0 |      0 |    0 |          0 |
+|       (u_host)                          |                                                        uart_host |        673 |        673 |       0 |     0 |    969 |      0 |      0 |    0 |          0 |
+|       u_rxf                             |                                                        sync_fifo |        579 |        419 |     160 |     0 |     31 |      0 |      0 |    0 |          0 |
+|       u_txf                             |                                        sync_fifo__parameterized0 |        163 |        143 |      20 |     0 |     22 |      0 |      0 |    0 |          0 |
+|     u_lbm                               |                                                          lbm_top |     254408 |     238511 |     492 | 15405 | 195106 |     62 |      2 |    6 |        514 |
+|       (u_lbm)                           |                                                          lbm_top |        331 |        331 |       0 |     0 |   5467 |      0 |      0 |    0 |          0 |
+|       g_cu[0].g_lane[0].u_sar           |                                                        reg_slice |         70 |         70 |       0 |     0 |    246 |      0 |      0 |    0 |          0 |
+|       g_cu[0].g_lane[0].u_saw           |                                                      reg_slice_1 |         70 |         70 |       0 |     0 |    246 |      0 |      0 |    0 |          0 |
+|       g_cu[0].g_lane[0].u_sb            |                                        reg_slice__parameterized1 |          1 |          1 |       0 |     0 |      3 |      0 |      0 |    0 |          0 |
+|       g_cu[0].g_lane[0].u_sr            |                                        reg_slice__parameterized0 |        129 |        129 |       0 |     0 |    771 |      0 |      0 |    0 |          0 |
+|       g_cu[0].g_lane[0].u_sw            |                                      reg_slice__parameterized0_2 |        407 |        407 |       0 |     0 |   1556 |      0 |      0 |    0 |          0 |
+|       g_cu[0].u_cu                      |                                                           lbm_cu |     126098 |     118148 |     246 |  7704 |  91993 |     31 |      1 |    3 |        257 |
+|         (g_cu[0].u_cu)                  |                                                           lbm_cu |       3843 |       3823 |       0 |    20 |   4384 |      1 |      0 |    3 |          1 |
+|         g_arf[0].u_arf                  |                                    sync_fifo__parameterized1_439 |         56 |         32 |      24 |     0 |      7 |      0 |      0 |    0 |          0 |
+|         g_in[0].u_in                    |                                                      pf_fifo_440 |        367 |        367 |       0 |     0 |    839 |      2 |      1 |    0 |          0 |
+|         g_mx.u_dp                       |                                                    lbm_mx_dp_441 |     117804 |     110132 |       0 |  7672 |  82346 |      0 |      0 |    0 |        250 |
+|         g_mx.u_st                       |                                                    lowbias32_442 |        121 |        121 |       0 |     0 |    130 |      0 |      0 |    0 |          6 |
+|         g_outp.u_out                    |                                      pf_fifo__parameterized1_443 |        556 |        556 |       0 |     0 |   1313 |      4 |      0 |    0 |          0 |
+|         g_outp.u_rlf                    |                                    sync_fifo__parameterized3_444 |        391 |        211 |     180 |     0 |     30 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_bq                 |                                                      pf_fifo_445 |       1068 |       1068 |       0 |     0 |   1304 |      4 |      0 |    0 |          0 |
+|         g_pkunpack.u_d4                 |                                                        delay_446 |        110 |         99 |       0 |    11 |     17 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_dec                |                                                     lbmx_dec_447 |        640 |        639 |       0 |     1 |    319 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_rl                 |                                    sync_fifo__parameterized2_448 |         70 |         60 |      10 |     0 |     20 |      0 |      0 |    0 |          0 |
+|         g_w[0].u_awf                    |                                    sync_fifo__parameterized1_449 |         49 |         25 |      24 |     0 |      7 |      0 |      0 |    0 |          0 |
+|         g_w[0].u_bl                     |                                    sync_fifo__parameterized4_450 |         26 |         18 |       8 |     0 |     10 |      0 |      0 |    0 |          0 |
+|         g_win[0].u_lb1                  |                                      pf_fifo__parameterized0_451 |        774 |        774 |       0 |     0 |    942 |     10 |      0 |    0 |          0 |
+|         g_win[0].u_lb2                  |                                      pf_fifo__parameterized0_452 |        281 |        281 |       0 |     0 |    325 |     10 |      0 |    0 |          0 |
+|       g_cu[1].g_lane[0].u_sar           |                                                      reg_slice_3 |         71 |         71 |       0 |     0 |    246 |      0 |      0 |    0 |          0 |
+|       g_cu[1].g_lane[0].u_saw           |                                                      reg_slice_4 |         71 |         71 |       0 |     0 |    246 |      0 |      0 |    0 |          0 |
+|       g_cu[1].g_lane[0].u_sb            |                                      reg_slice__parameterized1_5 |          1 |          1 |       0 |     0 |      3 |      0 |      0 |    0 |          0 |
+|       g_cu[1].g_lane[0].u_sr            |                                      reg_slice__parameterized0_6 |        130 |        130 |       0 |     0 |    771 |      0 |      0 |    0 |          0 |
+|       g_cu[1].g_lane[0].u_sw            |                                      reg_slice__parameterized0_7 |        407 |        407 |       0 |     0 |   1556 |      0 |      0 |    0 |          0 |
+|       g_cu[1].u_cu                      |                                                         lbm_cu_8 |     126625 |     118678 |     246 |  7701 |  92002 |     31 |      1 |    3 |        257 |
+|         (g_cu[1].u_cu)                  |                                                         lbm_cu_8 |       3780 |       3760 |       0 |    20 |   4387 |      1 |      0 |    3 |          1 |
+|         g_arf[0].u_arf                  |                                        sync_fifo__parameterized1 |         56 |         32 |      24 |     0 |      7 |      0 |      0 |    0 |          0 |
+|         g_in[0].u_in                    |                                                          pf_fifo |        363 |        363 |       0 |     0 |    839 |      2 |      1 |    0 |          0 |
+|         g_mx.u_dp                       |                                                        lbm_mx_dp |     118490 |     110821 |       0 |  7669 |  82352 |      0 |      0 |    0 |        250 |
+|         g_mx.u_st                       |                                                        lowbias32 |        119 |        119 |       0 |     0 |    130 |      0 |      0 |    0 |          6 |
+|         g_outp.u_out                    |                                          pf_fifo__parameterized1 |        554 |        554 |       0 |     0 |   1313 |      4 |      0 |    0 |          0 |
+|         g_outp.u_rlf                    |                                        sync_fifo__parameterized3 |        391 |        211 |     180 |     0 |     30 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_bq                 |                                                        pf_fifo_9 |       1063 |       1063 |       0 |     0 |   1304 |      4 |      0 |    0 |          0 |
+|         g_pkunpack.u_d4                 |                                                            delay |         75 |         64 |       0 |    11 |     17 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_dec                |                                                         lbmx_dec |        608 |        607 |       0 |     1 |    319 |      0 |      0 |    0 |          0 |
+|         g_pkunpack.u_rl                 |                                        sync_fifo__parameterized2 |         69 |         59 |      10 |     0 |     20 |      0 |      0 |    0 |          0 |
+|         g_w[0].u_awf                    |                                     sync_fifo__parameterized1_10 |         48 |         24 |      24 |     0 |      7 |      0 |      0 |    0 |          0 |
+|         g_w[0].u_bl                     |                                        sync_fifo__parameterized4 |         26 |         18 |       8 |     0 |     10 |      0 |      0 |    0 |          0 |
+|         g_win[0].u_lb1                  |                                          pf_fifo__parameterized0 |        774 |        774 |       0 |     0 |    942 |     10 |      0 |    0 |          0 |
+|         g_win[0].u_lb2                  |                                       pf_fifo__parameterized0_11 |        278 |        278 |       0 |     0 |    325 |     10 |      0 |    0 |          0 |
++-----------------------------------------+------------------------------------------------------------------+------------+------------+---------+-------+--------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

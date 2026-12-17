@@ -1,0 +1,217 @@
+(V100 node)
+vie 04 dic 2026 17:55:22 CET
+Tesla V100-PCIE-32GB
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 27840 (host 0 0 0 27840); general path 0 of 27840 fluid updates
+  packed 13 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check poiseuille   FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 27840 fluid updates
+  packed 13 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 464 (host 0 0 0 464); general path 464 of 27840 fluid updates
+  packed 13 bits: 4848 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 14 bits: 4848 values stored as escapes in 30 steps, escape errors 0
+check couette      FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 8640 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 464 of 27840 fluid updates
+  packed 13 bits: 7520 values stored as escapes in 30 steps, escape errors 0
+check taylor_green FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check taylor_green FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 64912 of 147456 initial values (4.40e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check taylor_green FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 147456 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 491520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 64912 of 147456 initial values (4.40e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 93904 of 147456 initial values (6.37e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 14 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 2262 (host 0 0 0 2262); general path 2262 of 182520 fluid updates
+  packed 13 bits: 5181 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 14 bits: 5179 values stored as escapes in 30 steps, escape errors 0
+check cavity       FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 57600 values differ (worst step), signed zeros 0, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 2262 of 182520 fluid updates
+  packed 13 bits: 20350 values stored as escapes in 30 steps, escape errors 0
+check cyl1         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 411690 (host 0 0 0 411690); general path 0 of 411690 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cyl1         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 411690 (host 0 0 0 411690); general path 0 of 411690 fluid updates
+  packed 14 bits: 7274 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 44810 of 129600 initial values (3.46e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl1         FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 129600 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 411690 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 44810 of 129600 initial values (3.46e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 66322 of 129600 initial values (5.12e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl2         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 733620 (host 0 0 0 733620); general path 0 of 733620 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+check cyl2         FAST host vs GPU in place, fast kernel, fint, enc32, h3, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 733620 (host 0 0 0 733620); general path 0 of 733620 fluid updates
+  packed 14 bits: 18665 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 78812 of 230400 initial values (3.42e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+check cyl2         FAST host vs GPU in place, fast kernel, psr, hkey, fma (hash): 30 steps, 0 of 230400 values differ (worst step), signed zeros 4, forced flags 0; GPU counters fail 0 clamp 0 shift 0 offgrid 0 (host 0 0 0 0); general path 0 of 733620 fluid updates
+  packed 16 bits: 0 values stored as escapes in 30 steps, escape errors 0
+g2b_gpu_init: 78812 of 230400 initial values (3.42e-01) do not fit in 14 bits; escape table of 2^16 entries too small (--esc-cap)
+g2b_gpu_init: 117932 of 230400 initial values (5.12e-01) do not fit in 13 bits; escape table of 2^16 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1258.2,13334.7,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1238.7,13544.3,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1238.4,13547.1,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3131.9,5356.8,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3132.8,5355.3,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3119.7,5377.9,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3326.7,5043.1,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3323.0,5048.8,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3310.8,5067.5,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw14,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 67298192 of 150994944 initial values (4.46e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,1105.6,15174.6,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,1089.3,15401.9,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma,fast,19,1000,1089.3,15401.6,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2863.4,5859.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2870.5,5844.7,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,1.0000,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2859.6,5867.0,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),taylor_green,4096,4096,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 67295248 of 150994944 initial values (4.46e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 96450320 of 150994944 initial values (6.39e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1131.9,14278.7,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1139.4,14185.7,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma,fast,18,1000,1115.2,14493.6,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3085.1,5239.1,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3076.7,5253.3,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,18,1000,3058.4,5284.8,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3227.8,5007.4,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3221.9,5016.5,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,18,1000,3211.2,5033.3,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,3192.3,5063.1,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,3201.4,5048.7,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_fint_e32_h3_hk_fma_pw13,fast,18,1000,3175.3,5090.1,0.000e+00,0,0,0,1.725e-01
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,1024.8,15772.0,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,1021.9,15816.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma,fast,19,1000,1009.9,16003.8,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2821.2,5729.1,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2837.1,5696.9,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw16,fast,19,1000,2828.3,5714.6,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,2926.2,5523.4,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,2929.4,5517.4,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw14,fast,19,1000,2915.3,5544.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,2856.3,5658.6,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,2863.8,5643.8,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,0.9995,ep_fast_kernel_psr_hk_fma_pw13,fast,19,1000,2851.5,5668.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),poiseuille,4096,3946,pw13,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,1229.5,13393.5,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,1232.0,13366.5,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma,fast,14,1000,1213.2,13573.5,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,3267.8,5039.2,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,3260.1,5051.2,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,14,1000,3248.5,5069.2,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,3407.6,4832.5,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,3407.7,4832.3,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,14,1000,3400.5,4842.6,2.465e-04,0,0,0,2.465e-04
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw14,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 29174644 of 148206276 initial values (1.97e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,1066.6,15439.2,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,1072.8,15349.3,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma,fast,15,1000,1055.8,15597.3,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,2978.3,5529.1,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,2972.3,5540.3,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,0.9990,ep_fast_kernel_psr_hk_fma_pw16,fast,15,1000,2968.5,5547.4,2.465e-04,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cavity,4058,4058,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 29166828 of 148206276 initial values (1.97e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 77002204 of 148206276 initial values (5.20e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1139.2,14139.1,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1122.8,14346.4,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1122.7,14348.0,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3102.7,5191.5,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3094.5,5205.3,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3087.2,5217.6,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,3618.6,4451.4,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw14,escapes_per_value,1.971e-03,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,4169.6,3863.2,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw14,escapes_per_value,4.582e-03,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,4074.6,3953.3,0.000e+00,0,0,0,1.162e-01
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw14,escapes_per_value,4.213e-03,escape_errors,0
+g2b_gpu_init: 51691482 of 144970560 initial values (3.57e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,1016.1,15853.1,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,1006.1,16009.6,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma,fast,16,1000,1006.2,16009.3,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2843.8,5664.3,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2840.6,5670.7,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,0.9846,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2834.2,5683.4,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl1,8160,1974,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 51688922 of 144970560 initial values (3.57e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 76595278 of 144970560 initial values (5.28e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1166.3,14481.7,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1151.2,14671.0,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma,fast,15,1000,1151.2,14671.3,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3199.6,5278.7,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3193.0,5289.6,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw16,fast,15,1000,3186.0,5301.2,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,4148.9,4070.9,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw14,escapes_per_value,3.748e-03,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,4930.5,3425.5,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw14,escapes_per_value,7.402e-03,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_fint_e32_h3_hk_fma_pw14,fast,15,1000,4219.0,4003.2,0.000e+00,0,0,0,1.786e-01
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw14,escapes_per_value,4.104e-03,escape_errors,0
+g2b_gpu_init: 53619556 of 152006400 initial values (3.53e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,1057.0,15979.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,1037.0,16287.0,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma,fast,16,1000,1040.6,16230.1,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2933.8,5757.0,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2936.5,5751.7,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,0.9787,ep_fast_kernel_psr_hk_fma_pw16,fast,16,1000,2925.0,5774.2,0.000e+00,0,0,0,0.000e+00
+Tesla V100-PCIE-32GB (sm_70),cyl2,8320,2030,pw16,escapes_per_value,0.000e+00,escape_errors,0
+g2b_gpu_init: 53616836 of 152006400 initial values (3.53e-01) do not fit in 14 bits; escape table of 2^22 entries too small (--esc-cap)
+g2b_gpu_init: 79725020 of 152006400 initial values (5.24e-01) do not fit in 13 bits; escape table of 2^23 entries too small (--esc-cap)
+vie 04 dic 2026 18:12:25 CET

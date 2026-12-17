@@ -37,14 +37,18 @@ check the paper's results:
 | `error_control/compare.py` | period and amplitude of a wake probe, used by the evaluations |
 | `data/figures/` | data of the figures that plot run outputs (written by `fig_data.py`) |
 | `data/verification/` | tables, maps and data of the verification against FP64 (written by `ver_eval.py`) |
-| TODO | FPGA reference model and board logs; GPU kernels and logs |
+| `fpga/` | the FPGA solver of Section VI: its reference validation model, RTL, testbenches, board scripts and the logs of the board runs (`fpga/README.md`) |
+| `gpu/` | the CUDA kernels of Section VI-B, their host emulation and tests, the FluidX3D comparison and its logs (`gpu/README.md`) |
 
 ## Requirements
 
 - A C11 compiler (gcc or clang) and `make`.
 - Python 3.7 or later. The evaluation scripts use only the standard library.
 - For the ZFP baseline only: libzfp 1.0.1.
-- For `hw/`: Verilator (testbenches) and AMD Vivado (synthesis).
+- For `hw/` and `fpga/`: Verilator (testbenches) and AMD Vivado (synthesis);
+  for the board runs, an AMD VCU128.
+- For `gpu/`: the CUDA toolkit and an NVIDIA GPU (the paper used a V100
+  and an A100); for the comparison, FluidX3D at commit 0497562.
 
 ## Build
 
@@ -59,7 +63,8 @@ reproduce across machines.
 
 The C sources are formatted with clang-format (`.clang-format`), the
 Python scripts with ruff (`ruff.toml`) and the shell scripts with shfmt
-(`.editorconfig`).
+(`.editorconfig`). The files in `fpga/` and `gpu/` keep the layout they had
+when the board and GPU runs were made.
 
 ## A first run
 
@@ -164,14 +169,35 @@ TODO: pending before release. The run-output summaries are not yet in
 
 ## Hardware
 
-TODO: Verilator testbenches (`hw/tb/run_tb.sh`), out-of-context synthesis
-on a Kintex UltraScale KU115 (`hw/synth/run_all.sh`), the FPGA solver on the
-VCU128 board (reference model and logs), and the GPU measurements.
+TODO: Verilator testbenches (`hw/tb/run_tb.sh`) and out-of-context synthesis
+on a Kintex UltraScale KU115 (`hw/synth/run_all.sh`).
+
+The FPGA solver on the VCU128 (Section VI) is in `fpga/`; `fpga/README.md`
+builds the model and runs the acceptance test, the testbenches and the board
+runs, and maps every number of the section to its log:
+
+| Paper | Files |
+|---|---|
+| Table "The same FPGA solver on one DDR4 channel" | `fpga/results/ddr4_bursts/energy_b128.log`, `fpga/results/tile_reference/board/energy_n4b.log` |
+| Burst series (512 B to 4 KB) | `fpga/results/ddr4_bursts/energy_b{16,32,64,128}.log` |
+| (a) bit-exact on the board and under Verilator | `fpga/results/ddr4_bursts/board/`, `fpga/results/tile_reference/board/`, `fpga/results/verilator/` |
+| (b) acceptance test of the CCS model, eight streams | `fpga/model/results/e0/summary.txt` (`fpga/model/e0/e0_check.py`) |
+| LUTs per unit, timing, power estimate | `fpga/results/*/builds/` |
+
+The GPU kernels (Section VI-B) are in `gpu/`; `gpu/README.md` builds and
+checks them, runs the six flows and the comparison with FluidX3D, and maps
+the GPU table to its logs:
+
+| Paper | Files |
+|---|---|
+| Table "D2Q9 on GPUs": MLUPS and nJ | `gpu/results/{v100,a100}_same.txt` (`gpu/gpu_table.py`) |
+| Table "D2Q9 on GPUs": passes, CCS rows | `gpu/results/e0_verdicts.md` (`gpu/g2_eval.py`) |
+| The host emulation reproduces the GPU to the bit | `gpu/results/{v100,a100}_packed_checks.log` |
 
 ## License
 
 - Code, RTL and scripts: BSD 3-Clause License, in `LICENSE`.
-- Data (`runs/`, `data/`): Creative Commons Attribution
+- Data (`runs/`, `data/`, `fpga/results/`, `fpga/model/results/`, `gpu/results/`): Creative Commons Attribution
   4.0 International (CC BY 4.0), in `LICENSE-data`.
 
 Copyright (c) 2026, Universitat Politècnica de València.

@@ -1,0 +1,43 @@
+programmed ddr_pk_n4_240b32
+== couette_s1_from0_n300
+link up: hbm_ready=True
+link at 12.00 Mbaud
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/couette_s1_from0_n300: 16x60x1, 4 units, 300 steps, 386249 cycles (1.341 cycles/cell/step, 5.365 per unit), 179.0 MLUPS at 240 MHz; HBM read 84950 write 77320 beats (18.03 bytes per update); load 0.0 s, run 0.01 s, read 0.1 s; 0 words differ
+PASS
+== poiseuille_s1_from39000_n300
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/poiseuille_s1_from39000_n300: 16x60x1, 4 units, 300 steps, 561724 cycles (1.950 cycles/cell/step, 7.802 per unit), 123.0 MLUPS at 240 MHz; HBM read 165600 write 148800 beats (34.93 bytes per update); load 0.0 s, run 0.01 s, read 0.1 s; 0 words differ
+PASS
+== taylor_green_s1_from0_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/taylor_green_s1_from0_n100: 128x128x1, 4 units, 100 steps, 1409785 cycles (0.860 cycles/cell/step, 3.442 per unit), 278.9 MLUPS at 240 MHz; HBM read 876621 write 826605 beats (33.27 bytes per update); load 0.3 s, run 0.01 s, read 0.4 s; 0 words differ
+PASS
+== cavity_s1_from0_n300
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/cavity_s1_from0_n300: 80x80x1, 4 units, 300 steps, 1208360 cycles (0.629 cycles/cell/step, 2.517 per unit), 381.3 MLUPS at 240 MHz; HBM read 650713 write 605167 beats (20.93 bytes per update); load 0.1 s, run 0.01 s, read 0.2 s; 0 words differ
+PASS
+== cavity_s1_from49000_n200
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/cavity_s1_from49000_n200: 80x80x1, 4 units, 200 steps, 941379 cycles (0.735 cycles/cell/step, 2.942 per unit), 326.3 MLUPS at 240 MHz; HBM read 536949 write 497350 beats (25.86 bytes per update); load 0.1 s, run 0.01 s, read 0.2 s; 0 words differ
+PASS
+== cyl1_s1_from25000_n150
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/cyl1_s1_from25000_n150: 240x60x1, 4 units, 150 steps, 1530146 cycles (0.708 cycles/cell/step, 2.834 per unit), 338.8 MLUPS at 240 MHz; HBM read 1004287 write 907198 beats (28.32 bytes per update); load 0.3 s, run 0.01 s, read 0.3 s; 0 words differ
+PASS
+== cyl2_s1_from25000_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/cyl2_s1_from25000_n100: 320x80x1, 4 units, 100 steps, 1760875 cycles (0.688 cycles/cell/step, 2.751 per unit), 348.9 MLUPS at 240 MHz; HBM read 1168508 write 1082790 beats (28.14 bytes per update); load 0.4 s, run 0.01 s, read 0.5 s; 0 words differ
+PASS
+== tg1024_n100
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+cases_pk/tg1024_n100: 1024x1024x1, 4 units, 100 steps, 83043044 cycles (0.792 cycles/cell/step, 3.168 per unit), 303.0 MLUPS at 240 MHz; HBM read 53107656 write 52709619 beats (32.29 bytes per update); load 18.3 s, run 0.35 s, read 19.3 s; 0 words differ
+PASS
+ALL DONE

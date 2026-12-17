@@ -1,0 +1,37 @@
+programmed ddr_pk_n4_240b32
+== ddr_pk_n4_240b32 tg1024 20k
+link up: hbm_ready=True
+link at 12.00 Mbaud
+bitstream: 4 units, D2Q9 mx packed
+rails: VCCINT(0x65/1) VCCBRAM(0x65/0) VCCHBM(0x68) MGTAVTT(0x69) UTIL_3V3(0x6a) UTIL_5V0(0x6b); within UTIL_5V0: DDR4_VDDQ(0x64/buck2) RLD3_VDDQ(0x64/buck1) VCC1V8(0x63/buck1) VADJ(0x63/buck2) QDR4_VDDQ(0x62/buck1) UTIL_1V30(0x62/buck2) UTIL_1V35(0x61/buck1) SYS_1V0(0x61/buck2)
+cases_pk/tg1024_n100: 1024x1024x1, 4 units, 20000 steps, 16556902028 cycles (0.789 cycles/cell/step, 3.158 per unit), 304.0 MLUPS at 240 MHz; HBM read 10582847293 write 10503853712 beats (32.18 bytes per update); load 18.3 s, run 69.34 s, read 0.0 s
+power (regulator outputs): idle 17.38 W (17 samples), run 22.98 W (112 samples), 75.59 nJ per update (18.42 above idle); regulator inputs: idle 18.01 W, run 23.70 W, 77.97 nJ per update
+  rails, idle mean W: VCCINT 6.89 VCCBRAM 0.50 VCCHBM 0.19 MGTAVTT 0.07 UTIL_3V3 3.22 UTIL_5V0 6.51 DDR4_VDDQ -0.00 RLD3_VDDQ 0.43 VCC1V8 1.53 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+  rails, run mean W: VCCINT 10.29 VCCBRAM 0.61 VCCHBM 0.19 MGTAVTT 0.07 UTIL_3V3 3.22 UTIL_5V0 8.59 DDR4_VDDQ 1.77 RLD3_VDDQ 0.43 VCC1V8 1.77 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+== ddr_pk_n4_240b32 cyl2 1M
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 mx packed
+rails: VCCINT(0x65/1) VCCBRAM(0x65/0) VCCHBM(0x68) MGTAVTT(0x69) UTIL_3V3(0x6a) UTIL_5V0(0x6b); within UTIL_5V0: DDR4_VDDQ(0x64/buck2) RLD3_VDDQ(0x64/buck1) VCC1V8(0x63/buck1) VADJ(0x63/buck2) QDR4_VDDQ(0x62/buck1) UTIL_1V30(0x62/buck2) UTIL_1V35(0x61/buck1) SYS_1V0(0x61/buck2)
+cases_pk/cyl2_s1_from25000_n100: 320x80x1, 4 units, 1000000 steps, 16709511262 cycles (0.653 cycles/cell/step, 2.611 per unit), 367.7 MLUPS at 240 MHz; HBM read 11085149101 write 10277955923 beats (26.70 bytes per update); load 0.4 s, run 69.87 s, read 0.0 s
+power (regulator outputs): idle 17.50 W (17 samples), run 24.75 W (113 samples), 67.32 nJ per update (19.72 above idle); regulator inputs: idle 18.17 W, run 25.70 W, 69.89 nJ per update
+  rails, idle mean W: VCCINT 6.96 VCCBRAM 0.48 VCCHBM 0.20 MGTAVTT 0.07 UTIL_3V3 3.22 UTIL_5V0 6.57 DDR4_VDDQ 1.80 RLD3_VDDQ 0.43 VCC1V8 1.53 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+  rails, run mean W: VCCINT 12.08 VCCBRAM 0.64 VCCHBM 0.19 MGTAVTT 0.07 UTIL_3V3 3.23 UTIL_5V0 8.55 DDR4_VDDQ 1.77 RLD3_VDDQ 0.43 VCC1V8 1.78 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+programmed ddr_fpk_n4_240b32
+== ddr_fpk_n4_240b32 tg1024 20k
+link up: hbm_ready=True
+link at 12.00 Mbaud
+bitstream: 4 units, D2Q9 packed
+rails: VCCINT(0x65/1) VCCBRAM(0x65/0) VCCHBM(0x68) MGTAVTT(0x69) UTIL_3V3(0x6a) UTIL_5V0(0x6b); within UTIL_5V0: DDR4_VDDQ(0x64/buck2) RLD3_VDDQ(0x64/buck1) VCC1V8(0x63/buck1) VADJ(0x63/buck2) QDR4_VDDQ(0x62/buck1) UTIL_1V30(0x62/buck2) UTIL_1V35(0x61/buck1) SYS_1V0(0x61/buck2)
+cases_fpk/tg1024_n100: 1024x1024x1, 4 units, 20000 steps, 34796539784 cycles (1.659 cycles/cell/step, 6.637 per unit), 144.6 MLUPS at 240 MHz; HBM read 23859840000 write 23674880000 beats (72.53 bytes per update); load 31.8 s, run 145.33 s, read 0.0 s
+power (regulator outputs): idle 17.48 W (17 samples), run 22.00 W (235 samples), 152.11 nJ per update (31.26 above idle); regulator inputs: idle 18.16 W, run 22.54 W, 155.86 nJ per update
+  rails, idle mean W: VCCINT 6.94 VCCBRAM 0.50 VCCHBM 0.19 MGTAVTT 0.07 UTIL_3V3 3.22 UTIL_5V0 6.57 DDR4_VDDQ -0.01 RLD3_VDDQ 0.43 VCC1V8 1.54 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+  rails, run mean W: VCCINT 9.19 VCCBRAM 0.63 VCCHBM 0.19 MGTAVTT 0.06 UTIL_3V3 3.23 UTIL_5V0 8.69 DDR4_VDDQ 1.83 RLD3_VDDQ 0.43 VCC1V8 1.79 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+== ddr_fpk_n4_240b32 cyl2 1M
+link up: hbm_ready=True
+bitstream: 4 units, D2Q9 packed
+rails: VCCINT(0x65/1) VCCBRAM(0x65/0) VCCHBM(0x68) MGTAVTT(0x69) UTIL_3V3(0x6a) UTIL_5V0(0x6b); within UTIL_5V0: DDR4_VDDQ(0x64/buck2) RLD3_VDDQ(0x64/buck1) VCC1V8(0x63/buck1) VADJ(0x63/buck2) QDR4_VDDQ(0x62/buck1) UTIL_1V30(0x62/buck2) UTIL_1V35(0x61/buck1) SYS_1V0(0x61/buck2)
+cases_fpk/cyl2_s1_from25000_n100: 320x80x1, 4 units, 1000000 steps, 45502764043 cycles (1.777 cycles/cell/step, 7.110 per unit), 135.0 MLUPS at 240 MHz; HBM read 31856000000 write 28960000000 beats (76.02 bytes per update); load 0.8 s, run 189.91 s, read 0.0 s
+power (regulator outputs): idle 17.56 W (17 samples), run 22.34 W (307 samples), 165.42 nJ per update (35.40 above idle); regulator inputs: idle 18.19 W, run 22.96 W, 170.05 nJ per update
+  rails, idle mean W: VCCINT 7.02 VCCBRAM 0.49 VCCHBM 0.19 MGTAVTT 0.06 UTIL_3V3 3.22 UTIL_5V0 6.57 DDR4_VDDQ 1.87 RLD3_VDDQ 0.43 VCC1V8 1.51 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+  rails, run mean W: VCCINT 9.56 VCCBRAM 0.62 VCCHBM 0.19 MGTAVTT 0.06 UTIL_3V3 3.22 UTIL_5V0 8.67 DDR4_VDDQ 1.83 RLD3_VDDQ 0.43 VCC1V8 1.78 VADJ -0.01 QDR4_VDDQ 0.27 UTIL_1V30 0.01 UTIL_1V35 -0.09 SYS_1V0 0.27
+ALL DONE

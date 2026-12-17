@@ -1,0 +1,84 @@
+== cavity_s1_from0_n300_u1
+build/f8c_reg_fpk/cavity_s1_from0_n300_u1: 80x80 packed, 1 units, 300 steps, 2989695 cycles (1.557 cycles/cell/step, 1.557 per unit), read 2238600 write 2184000 beats (73.71 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from0_n300_u2
+build/f8c_reg_fpk/cavity_s1_from0_n300_u2: 80x80 packed, 2 units, 300 steps, 1604133 cycles (0.835 cycles/cell/step, 1.671 per unit), read 2293200 write 2184000 beats (74.62 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from0_n300_u3
+build/f8c_reg_fpk/cavity_s1_from0_n300_u3: 80x80 packed, 3 units, 300 steps, 1150310 cycles (0.599 cycles/cell/step, 1.797 per unit), read 2347800 write 2184000 beats (75.53 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from0_n300_u4
+build/f8c_reg_fpk/cavity_s1_from0_n300_u4: 80x80 packed, 4 units, 300 steps, 910319 cycles (0.474 cycles/cell/step, 1.896 per unit), read 2402400 write 2184000 beats (76.44 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from49000_n200_u1
+build/f8c_reg_fpk/cavity_s1_from49000_n200_u1: 80x80 packed, 1 units, 200 steps, 1993305 cycles (1.557 cycles/cell/step, 1.557 per unit), read 1492400 write 1456000 beats (73.71 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from49000_n200_u2
+build/f8c_reg_fpk/cavity_s1_from49000_n200_u2: 80x80 packed, 2 units, 200 steps, 1069678 cycles (0.836 cycles/cell/step, 1.671 per unit), read 1528800 write 1456000 beats (74.62 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from49000_n200_u3
+build/f8c_reg_fpk/cavity_s1_from49000_n200_u3: 80x80 packed, 3 units, 200 steps, 766967 cycles (0.599 cycles/cell/step, 1.798 per unit), read 1565200 write 1456000 beats (75.53 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cavity_s1_from49000_n200_u4
+build/f8c_reg_fpk/cavity_s1_from49000_n200_u4: 80x80 packed, 4 units, 200 steps, 606640 cycles (0.474 cycles/cell/step, 1.896 per unit), read 1601600 write 1456000 beats (76.44 bytes per update), final 291.20 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== couette_s1_from0_n300_u1
+build/f8c_reg_fpk/couette_s1_from0_n300_u1: 16x60 packed, 1 units, 300 steps, 560160 cycles (1.945 cycles/cell/step, 1.945 per unit), read 353400 write 342000 beats (77.27 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== couette_s1_from0_n300_u2
+build/f8c_reg_fpk/couette_s1_from0_n300_u2: 16x60 packed, 2 units, 300 steps, 345334 cycles (1.199 cycles/cell/step, 2.398 per unit), read 364800 write 342000 beats (78.53 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== couette_s1_from0_n300_u3
+build/f8c_reg_fpk/couette_s1_from0_n300_u3: 16x60 packed, 3 units, 300 steps, 273408 cycles (0.949 cycles/cell/step, 2.848 per unit), read 376200 write 342000 beats (79.80 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== couette_s1_from0_n300_u4
+build/f8c_reg_fpk/couette_s1_from0_n300_u4: 16x60 packed, 4 units, 300 steps, 237399 cycles (0.824 cycles/cell/step, 3.297 per unit), read 387600 write 342000 beats (81.07 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl1_s1_from25000_n150_u1
+build/f8c_reg_fpk/cyl1_s1_from25000_n150_u1: 240x60 packed, 1 units, 150 steps, 3316638 cycles (1.535 cycles/cell/step, 1.535 per unit), read 2520300 write 2439000 beats (73.47 bytes per update), final 289.07 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl1_s1_from25000_n150_u2
+build/f8c_reg_fpk/cyl1_s1_from25000_n150_u2: 240x60 packed, 2 units, 150 steps, 1766914 cycles (0.818 cycles/cell/step, 1.636 per unit), read 2601600 write 2439000 beats (74.68 bytes per update), final 289.07 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl1_s1_from25000_n150_u3
+build/f8c_reg_fpk/cyl1_s1_from25000_n150_u3: 240x60 packed, 3 units, 150 steps, 1248588 cycles (0.578 cycles/cell/step, 1.734 per unit), read 2682900 write 2439000 beats (75.88 bytes per update), final 289.07 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl1_s1_from25000_n150_u4
+build/f8c_reg_fpk/cyl1_s1_from25000_n150_u4: 240x60 packed, 4 units, 150 steps, 990411 cycles (0.459 cycles/cell/step, 1.834 per unit), read 2764200 write 2439000 beats (77.08 bytes per update), final 289.07 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl2_s1_from25000_n100_u1
+build/f8c_reg_fpk/cyl2_s1_from25000_n100_u1: 320x80 packed, 1 units, 100 steps, 3864752 cycles (1.510 cycles/cell/step, 1.510 per unit), read 2968400 write 2896000 beats (73.31 bytes per update), final 289.60 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl2_s1_from25000_n100_u2
+build/f8c_reg_fpk/cyl2_s1_from25000_n100_u2: 320x80 packed, 2 units, 100 steps, 2022122 cycles (0.790 cycles/cell/step, 1.580 per unit), read 3040800 write 2896000 beats (74.21 bytes per update), final 289.60 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl2_s1_from25000_n100_u3
+build/f8c_reg_fpk/cyl2_s1_from25000_n100_u3: 320x80 packed, 3 units, 100 steps, 1420524 cycles (0.555 cycles/cell/step, 1.665 per unit), read 3113200 write 2896000 beats (75.11 bytes per update), final 289.60 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== cyl2_s1_from25000_n100_u4
+build/f8c_reg_fpk/cyl2_s1_from25000_n100_u4: 320x80 packed, 4 units, 100 steps, 1100353 cycles (0.430 cycles/cell/step, 1.719 per unit), read 3185600 write 2896000 beats (76.02 bytes per update), final 289.60 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== poiseuille_s1_from39000_n300_u1
+build/f8c_reg_fpk/poiseuille_s1_from39000_n300_u1: 16x60 packed, 1 units, 300 steps, 559613 cycles (1.943 cycles/cell/step, 1.943 per unit), read 353400 write 342000 beats (77.27 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== poiseuille_s1_from39000_n300_u2
+build/f8c_reg_fpk/poiseuille_s1_from39000_n300_u2: 16x60 packed, 2 units, 300 steps, 345332 cycles (1.199 cycles/cell/step, 2.398 per unit), read 364800 write 342000 beats (78.53 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== poiseuille_s1_from39000_n300_u3
+build/f8c_reg_fpk/poiseuille_s1_from39000_n300_u3: 16x60 packed, 3 units, 300 steps, 273122 cycles (0.948 cycles/cell/step, 2.845 per unit), read 376200 write 342000 beats (79.80 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== poiseuille_s1_from39000_n300_u4
+build/f8c_reg_fpk/poiseuille_s1_from39000_n300_u4: 16x60 packed, 4 units, 300 steps, 236970 cycles (0.823 cycles/cell/step, 3.291 per unit), read 387600 write 342000 beats (81.07 bytes per update), final 304.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== taylor_green_s1_from0_n100_u1
+build/f8c_reg_fpk/taylor_green_s1_from0_n100_u1: 128x128 packed, 1 units, 100 steps, 2455325 cycles (1.499 cycles/cell/step, 1.499 per unit), read 1885000 write 1856000 beats (73.07 bytes per update), final 290.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== taylor_green_s1_from0_n100_u2
+build/f8c_reg_fpk/taylor_green_s1_from0_n100_u2: 128x128 packed, 2 units, 100 steps, 1275278 cycles (0.778 cycles/cell/step, 1.557 per unit), read 1914000 write 1856000 beats (73.63 bytes per update), final 290.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== taylor_green_s1_from0_n100_u3
+build/f8c_reg_fpk/taylor_green_s1_from0_n100_u3: 128x128 packed, 3 units, 100 steps, 887398 cycles (0.542 cycles/cell/step, 1.625 per unit), read 1943000 write 1856000 beats (74.20 bytes per update), final 290.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
+== taylor_green_s1_from0_n100_u4
+build/f8c_reg_fpk/taylor_green_s1_from0_n100_u4: 128x128 packed, 4 units, 100 steps, 684921 cycles (0.418 cycles/cell/step, 1.672 per unit), read 1972000 write 1856000 beats (74.77 bytes per update), final 290.00 bits per cell; 0 rows with a different length, 0 words differ
+PASS
